@@ -6,10 +6,10 @@ _File này do GitHub Actions tự sinh mỗi ngày. Nguồn: Open-Meteo / CAMS (
 
 | Thành phố | PM2.5 TB (µg/m³) | US AQI cao nhất | Mức | Số ngày vượt QCVN |
 |---|---:|---:|---|---:|
-| Hà Nội | 24.4 | 119 | Kém cho nhóm nhạy cảm | 0 |
-| TP. Hồ Chí Minh | 18.1 | 76 | Trung bình | 0 |
-| Hải Phòng | 16.0 | 79 | Trung bình | 0 |
-| Cần Thơ | 13.8 | 78 | Trung bình | 0 |
+| Hà Nội | 24.5 | 119 | Kém cho nhóm nhạy cảm | 0 |
+| TP. Hồ Chí Minh | 18.4 | 76 | Trung bình | 0 |
+| Hải Phòng | 16.1 | 79 | Trung bình | 0 |
+| Cần Thơ | 13.9 | 78 | Trung bình | 0 |
 | Đà Nẵng | 9.1 | 60 | Trung bình | 0 |
 
 ## Cảnh báo PM2.5 bất thường (30 ngày gần nhất)
