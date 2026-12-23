@@ -1,13 +1,13 @@
 {
-  "data_through": "2026-12-21",
+  "data_through": "2026-12-22",
   "cities": [
     {
       "name_vi": "Hà Nội",
       "city": "hanoi",
-      "pm2_5_mean": 44.8,
+      "pm2_5_mean": 44.9,
       "pct_days_over_who": 97.7,
-      "pct_days_over_qcvn": 33.1,
-      "days": 1600,
+      "pct_days_over_qcvn": 33.2,
+      "days": 1601,
       "peak_month": 4,
       "cleanest_month": 10,
       "peak_to_low_ratio": 1.4
@@ -17,8 +17,8 @@
       "city": "haiphong",
       "pm2_5_mean": 30.7,
       "pct_days_over_who": 86.4,
-      "pct_days_over_qcvn": 12.3,
-      "days": 1600,
+      "pct_days_over_qcvn": 12.2,
+      "days": 1601,
       "peak_month": 1,
       "cleanest_month": 11,
       "peak_to_low_ratio": 1.7
@@ -28,8 +28,8 @@
       "city": "hcmc",
       "pm2_5_mean": 26.7,
       "pct_days_over_who": 90.1,
-      "pct_days_over_qcvn": 3.8,
-      "days": 1600,
+      "pct_days_over_qcvn": 3.7,
+      "days": 1601,
       "peak_month": 6,
       "cleanest_month": 3,
       "peak_to_low_ratio": 1.9
@@ -40,7 +40,7 @@
       "pm2_5_mean": 22.7,
       "pct_days_over_who": 65.3,
       "pct_days_over_qcvn": 5.0,
-      "days": 1600,
+      "days": 1601,
       "peak_month": 5,
       "cleanest_month": 8,
       "peak_to_low_ratio": 2.5
@@ -51,7 +51,7 @@
       "pm2_5_mean": 18.5,
       "pct_days_over_who": 61.4,
       "pct_days_over_qcvn": 0.6,
-      "days": 1600,
+      "days": 1601,
       "peak_month": 4,
       "cleanest_month": 10,
       "peak_to_low_ratio": 2.2
