@@ -1,4 +1,4 @@
-# Chất lượng không khí — cập nhật đến 2026-12-29
+# Chất lượng không khí — cập nhật đến 2026-12-30
 
 _File này do GitHub Actions tự sinh mỗi ngày. Nguồn: Open-Meteo / CAMS (số liệu mô hình, không phải trạm đo)._
 
@@ -6,11 +6,11 @@ _File này do GitHub Actions tự sinh mỗi ngày. Nguồn: Open-Meteo / CAMS (
 
 | Thành phố | PM2.5 TB (µg/m³) | US AQI cao nhất | Mức | Số ngày vượt QCVN |
 |---|---:|---:|---|---:|
-| Hà Nội | 44.0 | 173 | Kém | 3 |
-| TP. Hồ Chí Minh | 31.1 | 151 | Kém | 0 |
-| Cần Thơ | 30.6 | 135 | Kém cho nhóm nhạy cảm | 0 |
-| Hải Phòng | 22.4 | 92 | Trung bình | 0 |
-| Đà Nẵng | 18.3 | 97 | Trung bình | 0 |
+| Hà Nội | 48.3 | 173 | Kém | 3 |
+| TP. Hồ Chí Minh | 30.4 | 151 | Kém | 0 |
+| Cần Thơ | 27.9 | 132 | Kém cho nhóm nhạy cảm | 0 |
+| Hải Phòng | 21.8 | 92 | Trung bình | 0 |
+| Đà Nẵng | 18.6 | 97 | Trung bình | 0 |
 
 ## Cảnh báo PM2.5 bất thường (30 ngày gần nhất)
 
